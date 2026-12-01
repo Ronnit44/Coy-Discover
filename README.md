@@ -2,6 +2,15 @@
 
 A standalone, mobile-first profile discovery app built for the Coy SDE Intern take-home assignment. Swipe, like, and pass on mock profiles; mutual likes are stored as matches in SQLite.
 
+## Application Screenshots
+<img width="1920" height="1080" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/7cfb360f-8715-4e66-b4df-98cb0da3baa2" />
+<img width="1920" height="1080" alt="Screenshot (17)" src="https://github.com/user-attachments/assets/632e6b3b-1525-4ead-85bf-567a76057805" />
+<img width="1920" height="1080" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/8c739f77-8d94-4ad7-8333-226c0ffbbf8b" />
+
+
+
+
+
 ## Features
 
 - One profile at a time with touch, drag, Like, and Pass controls
